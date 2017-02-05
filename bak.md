@@ -1,12 +1,12 @@
 Bak is a useful utility for creating file backups of other files. Feed files in, get copies of the files, with the suffix `.bak`, out.
 
-Use:
+#### Use:
 
 ```
    bak {original_file1} {original_file2...}
 ```
 
-Example:
+#### Example:
 
 ```
    [foo@bar ~]$ ls
@@ -20,7 +20,7 @@ Example:
    oldfiles.zip   oldfiles.zip.bak
 ```
 
-Arguments:
+#### Arguments:
 
 ```
    Bak takes no arguments, although the future looks bright!
