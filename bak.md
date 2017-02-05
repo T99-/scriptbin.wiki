@@ -16,8 +16,8 @@ Example:
    background.jpg   importantstuff.txt   importantstuff.txt.bak   oldfiles.zip
    [foo@bar ~]$ bak background.jpg oldfiles.zip
    [foo@bar ~]$ ls
-   background.jpg   background.jpg.bak   importantstuff.txt   importantstuff.txt.bak   oldfiles.zip
-   oldfiles.zip.bak
+   background.jpg   background.jpg.bak   importantstuff.txt   importantstuff.txt.bak
+   oldfiles.zip   oldfiles.zip.bak
 ```
 
 Arguments:
