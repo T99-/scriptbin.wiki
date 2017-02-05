@@ -1,5 +1,3 @@
-# bak
-
 Bak is a useful utility for creating file backups of other files. Feed files in, get copies of the files, with the suffix `.bak`, out.
 
 Use:
